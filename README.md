@@ -278,23 +278,23 @@ The Vite dev proxy routes API calls to the backend:
 | `PATCH`  | `/api/v1/urls/{id}` | ✅ | Update alias, expiry, or activation |
 | `DELETE` | `/api/v1/urls/{id}` | ✅ | Delete URL |
 
-### 📊 Analytics
+###  Analytics
 
 | Method | Endpoint | Auth | Purpose |
 |:------:|:---------|:----:|:--------|
-| `GET` | `/api/v1/urls/{id}/stats` | ✅ | Aggregated click analytics (per URL) |
+| `GET` | `/api/v1/urls/{id}/stats` |  | Aggregated click analytics (per URL) |
 
-### 📱 QR Codes
+###  QR Codes
 
 | Method | Endpoint | Auth | Purpose |
 |:------:|:---------|:----:|:--------|
-| `GET` | `/api/v1/urls/{id}/qr` | ✅ | QR code (PNG or SVG) |
+| `GET` | `/api/v1/urls/{id}/qr` |  | QR code (PNG or SVG) |
 
 **Query parameters:**
 - `format=png\|svg` (default: `png`)
 - `size=64..1024` (default: `300`, PNG only)
 
-### 🌐 Redirect & WebSocket
+###  Redirect & WebSocket
 
 | Method | Endpoint | Purpose |
 |:------:|:---------|:--------|
@@ -332,7 +332,7 @@ curl -X POST http://localhost:8080/api/v1/urls \
 
 ---
 
-## 🔒 Rate Limiting
+##  Rate Limiting
 
 All limits enforced via **Redis** with `429 Too Many Requests`, `Retry-After`, and `X-RateLimit-*` headers.
 
@@ -346,7 +346,7 @@ All limits enforced via **Redis** with `429 Too Many Requests`, `Retry-After`, a
 
 ---
 
-## 🏗 Architecture
+##  Architecture
 
 <div align="center">
 
