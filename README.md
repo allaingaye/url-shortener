@@ -206,7 +206,7 @@ open http://localhost:5173
 |  **Frontend (Docker)** | http://localhost:3000 |
 |  **Reverb WebSocket** | ws://localhost:8080/app/{key} |
 
-> ⚠️ **Important:** Always run Composer commands **inside** the backend container:
+>  **Important:** Always run Composer commands **inside** the backend container:
 > ```bash
 > docker compose exec app composer require some/package
 > ```
@@ -214,7 +214,7 @@ open http://localhost:5173
 
 ---
 
-## 🎨 Frontend (React + TypeScript)
+##  Frontend (React + TypeScript)
 
 ### Pages
 
@@ -256,16 +256,16 @@ The Vite dev proxy routes API calls to the backend:
 
 ---
 
-## 📚 API Reference
+##  API Reference
 
-### 🔐 Authentication
+###  Authentication
 
 | Method | Endpoint | Auth | Purpose |
 |:------:|:---------|:----:|:--------|
 | `POST` | `/api/v1/auth/register` | — | Create account, returns token |
 | `POST` | `/api/v1/auth/login` | — | Authenticate (token + session) |
-| `POST` | `/api/v1/auth/logout` | ✅ | Revoke token + destroy session |
-| `GET`  | `/api/v1/auth/me` | ✅ | Current authenticated user |
+| `POST` | `/api/v1/auth/logout` |  | Revoke token + destroy session |
+| `GET`  | `/api/v1/auth/me` |  | Current authenticated user |
 | `GET`  | `/sanctum/csrf-cookie` | — | Set CSRF cookie (SPA auth) |
 
 ### 🔗 URLs
@@ -273,10 +273,10 @@ The Vite dev proxy routes API calls to the backend:
 | Method | Endpoint | Auth | Purpose |
 |:------:|:---------|:----:|:--------|
 | `POST`   | `/api/v1/urls` | Optional | Shorten a URL (guests allowed) |
-| `GET`    | `/api/v1/urls` | ✅ | List own URLs (search, filter, sort, paginate) |
-| `GET`    | `/api/v1/urls/{id}` | ✅ | Get one URL |
-| `PATCH`  | `/api/v1/urls/{id}` | ✅ | Update alias, expiry, or activation |
-| `DELETE` | `/api/v1/urls/{id}` | ✅ | Delete URL |
+| `GET`    | `/api/v1/urls` |  | List own URLs (search, filter, sort, paginate) |
+| `GET`    | `/api/v1/urls/{id}` |  | Get one URL |
+| `PATCH`  | `/api/v1/urls/{id}` |  | Update alias, expiry, or activation |
+| `DELETE` | `/api/v1/urls/{id}` |  | Delete URL |
 
 ###  Analytics
 
