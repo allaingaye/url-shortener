@@ -268,7 +268,7 @@ The Vite dev proxy routes API calls to the backend:
 | `GET`  | `/api/v1/auth/me` |  | Current authenticated user |
 | `GET`  | `/sanctum/csrf-cookie` | — | Set CSRF cookie (SPA auth) |
 
-### 🔗 URLs
+###  URLs
 
 | Method | Endpoint | Auth | Purpose |
 |:------:|:---------|:----:|:--------|
@@ -402,7 +402,7 @@ All limits enforced via **Redis** with `429 Too Many Requests`, `Retry-After`, a
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 url-shortener/
@@ -488,7 +488,7 @@ url-shortener/
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ### Backend (Pest 4)
 
@@ -499,9 +499,9 @@ docker compose exec app ./vendor/bin/pest --filter="throttles login"
 ```
 
 **Test coverage:**
-- ✅ **71 tests passing, 1 skipped**
-- ✅ **190+ assertions**
-- ✅ 2 CI workflows on every push
+-  **71 tests passing, 1 skipped**
+-  **190+ assertions**
+-  2 CI workflows on every push
 
 | Suite | Coverage |
 |:------|:---------|
